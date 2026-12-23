@@ -6,9 +6,9 @@
 
 <p><b>Hi! I'm a Data Engineer and AWS Cloud Solutions Architect from Barcelona, passionate about bridging the gap between data and reality. I enjoy building data solutions and contributing to open-source projects.</b></p>
 <p><i>“Driven to bridge the gap between data and reality, one analysis at a time.”</i></p>
-<p>Right now in <img src="https://cdn-icons-png.flaticon.com/256/10600/10600730.png" width="13"/> <b>Barcelona</b>: <b>11°C, <i>clear sky</i></b> &mdash; Sunrise: <b>08:14</b> | Sunset: <b>17:25</b></p>
+<p>Right now in <img src="https://cdn-icons-png.flaticon.com/256/10600/10600730.png" width="13"/> <b>Barcelona</b>: <b>10°C, <i>clear sky</i></b> &mdash; Sunrise: <b>08:15</b> | Sunset: <b>17:26</b></p>
 
-[![Website](https://img.shields.io/badge/Website-CC5500?style=for-the-badge&logo=&logoColor=white)](http://sergigarriga.dev/)
+[![Website](https://img.shields.io/badge/Website-CC5500?style=for-the-badge&logo=&logoColor=white)](http://sergigarrigamas.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sergigarrigamas)
 [![Github](https://img.shields.io/badge/GitHub-12100E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sergigarriga)
 [![CV](https://img.shields.io/badge/CV-Download-blue?style=for-the-badge&logo=google-drive&logoColor=white)](https://drive.google.com/file/d/1-qBoKDmgTZvWGWRZ4KwRbA1GdxjxRw9t/view?usp=sharing)
@@ -77,7 +77,7 @@
 <p><b>🚀 Open to collaborations and new opportunities! Let’s connect.</b></p>
 
 <p align="center">
-  <a href="https://sergigarriga.dev/#projects"><img src="https://img.shields.io/badge/Portfolio-Projects-orange?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio Projects"/></a>
+  <a href="https://sergigarrigamas.com/#projects"><img src="https://img.shields.io/badge/Portfolio-Projects-orange?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio Projects"/></a>
 </p>
 
 <p align="center">
@@ -85,4 +85,4 @@
 </p>
 
 ------------
-<p align="center">This <i>README</i> file is generated <b>every 3 hours</b>!</br>Last refresh: Wednesday, 23 December, 21:29 CET</p>
+<p align="center">This <i>README</i> file is generated <b>every 3 hours</b>!</br>Last refresh: Thursday, 24 December, 00:01 CET</p>
