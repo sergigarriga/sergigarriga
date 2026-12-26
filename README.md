@@ -8,10 +8,10 @@
 <p><i>“Driven to bridge the gap between data and reality, one analysis at a time.”</i></p>
 <p>Right now in <img src="https://cdn-icons-png.flaticon.com/256/10600/10600730.png" width="13"/> <b>Barcelona</b>: <b>14°C, <i>few clouds</i></b> &mdash; Sunrise: <b>08:16</b> | Sunset: <b>17:27</b></p>
 
-[![Website](https://img.shields.io/badge/Website-CC5500?style=for-the-badge&logo=&logoColor=white)](http://sergigarrigamas.com/)
+[![Website](https://img.shields.io/badge/Website-CC5500?style=for-the-badge&logo=&logoColor=white)](https://sergigarriga.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sergigarrigamas)
 [![Github](https://img.shields.io/badge/GitHub-12100E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sergigarriga)
-[![CV](https://img.shields.io/badge/CV-Download-blue?style=for-the-badge&logo=google-drive&logoColor=white)](https://drive.google.com/file/d/1-qBoKDmgTZvWGWRZ4KwRbA1GdxjxRw9t/view?usp=sharing)
+[![CV](https://img.shields.io/badge/CV-Download-blue?style=for-the-badge&logo=google-drive&logoColor=white)](https://sergigarriga.dev/cv/sergi-garriga-mas-cv.pdf)
 ![](https://komarev.com/ghpvc/?username=sergigarriga&color=green&style=for-the-badge&label=Profile+Views)
 
 <br>
@@ -77,7 +77,7 @@
 <p><b>🚀 Open to collaborations and new opportunities! Let’s connect.</b></p>
 
 <p align="center">
-  <a href="https://sergigarrigamas.com/#projects"><img src="https://img.shields.io/badge/Portfolio-Projects-orange?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio Projects"/></a>
+  <a href="https://sergigarriga.dev/#projects"><img src="https://img.shields.io/badge/Portfolio-Projects-orange?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio Projects"/></a>
 </p>
 
 <p align="center">
